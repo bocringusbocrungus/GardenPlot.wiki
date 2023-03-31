@@ -1,4 +1,4 @@
-Welcome to the GardenPlot wiki!
+Welcome to the Experimental Garden wiki!
 Here are a few examples and places to get started on the multiple ways of interacting with available sensors used in the scope of the project.
 Listed here are the troubleshooting guides/code:
 Moisture Sensor sources and troubleshooting > 
