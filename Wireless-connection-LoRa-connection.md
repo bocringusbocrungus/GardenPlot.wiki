@@ -1,0 +1,1 @@
+Information about wireless connection and console
